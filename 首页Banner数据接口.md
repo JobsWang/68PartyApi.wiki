@@ -17,9 +17,11 @@
 
 "status":"1000",
 
-"data":[
+"data":
 
-                   {
+[
+
+                  {
                      "activeId":"9082",
                      "activeName":"68服务产品",
                      "activeImage":"http://www.68party.com/cloud/images/20150118/6251421514855456.jpg",

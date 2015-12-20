@@ -14,8 +14,11 @@
 {
 
 "message":"操作成功 ",
+
 "status":"1000",
+
 "data":[
+
                    {
                      "activeId":"9082",
                      "activeName":"68服务产品",
@@ -25,13 +28,14 @@
                      "activeStatus":"1",
                      "activeType":"IT/计算机",
                      "activeUploader":"68活动网",  //活动主办方
-                     "joinNumber":100             //参加人数
-                     "favNumber":50               //收藏人数
-                     "activeTrackTime": "5"          //5天后结束，没有值，返回空值，0，表示活动结束。
-                     "jionState": "1"，              //1表示用户参加，0，表示没有参加。
-                     "favState": "1"，               //1表示用户收藏，0，表示没有收藏。
+                     "joinNumber":100,            //参加人数
+                     "favNumber":50,               //收藏人数
+                     "activeTrackTime": "5",          //5天后结束，没有值，返回空值，0，表示活动结束。
+                     "jionState": "1",              //1表示用户参加，0，表示没有参加。
+                     "favState": "1",               //1表示用户收藏，0，表示没有收藏。
                      "introduction":"68产品..."
                    }
+
               ]
 
 }

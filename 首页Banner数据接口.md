@@ -34,6 +34,7 @@
                      "activeTrackTime": "5",          //5天后结束，没有值，返回空值，0，表示活动结束。
                      "jionState": "1",              //1表示用户参加，0，表示没有参加。
                      "favState": "1",               //1表示用户收藏，0，表示没有收藏。
+                     "shareURL":"http://www.68party.com/.....html",
                      "introduction":"68产品..."
                    }
            ]

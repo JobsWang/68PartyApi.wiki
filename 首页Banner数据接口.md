@@ -20,8 +20,7 @@
 "data":
 
            [
-
-                 {
+                {
                      "activeId":"9082",
                      "activeName":"68服务产品",
                      "activeImage":"http://www.68party.com/cloud/images/20150118/6251421514855456.jpg",
@@ -37,7 +36,6 @@
                      "favState": "1",               //1表示用户收藏，0，表示没有收藏。
                      "introduction":"68产品..."
                    }
-
-              ]
+           ]
 
 }

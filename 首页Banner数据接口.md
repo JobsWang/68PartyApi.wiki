@@ -31,6 +31,10 @@
                      "activeUploader":"68活动网",  //活动主办方
                      "joinNumber":100,            //参加人数
                      "favNumber":50,               //收藏人数
+                     "moneyType":{
+                       "type":"1",                 //1为收费，0为免费。
+                       "money":100
+                     }
                      "activeTrackTime": "5",          //5天后结束，没有值，返回空值，0，表示活动结束。
                      "jionState": "1",              //1表示用户参加，0，表示没有参加。
                      "favState": "1",               //1表示用户收藏，0，表示没有收藏。

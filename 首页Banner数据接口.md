@@ -1,11 +1,11 @@
 ###请求方式：
         GET
 ###请求示例：
-        http://www.68party.com/appActivity/banner?addressId=1101&userId=60
+        http://www.68party.com/appActivity/banner?cityId=1101&userId=60
 
 ###参数说明:
 
-  参数1：addressId    (可选)   string    //城市Id,不传参数时,默认为：北京的Id(1101)。
+  参数1：cityId    (可选)   string    //城市Id,不传参数时,默认为：北京的Id(1101)。
 
   参数2：userId      （可选）   int      //登陆用户的id,没有登录传空。
   

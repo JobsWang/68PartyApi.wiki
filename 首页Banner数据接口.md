@@ -1,7 +1,7 @@
 ###请求方式：
         GET
 ###请求示例：
-        http://www.68party.com/appActivity/banner?cityId=1101&userId=60
+        http://www.68party.com/app/banner?cityId=1101&userId=60
 
 ###参数说明:
 
